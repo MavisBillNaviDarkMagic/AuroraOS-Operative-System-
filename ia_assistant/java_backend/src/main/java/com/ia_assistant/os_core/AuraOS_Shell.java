@@ -1,3 +1,4 @@
+git push -u origin main
 package com.ia_assistant.os_core;
 
 import com.ia_assistant.os_core.concurrency.Mutex;
