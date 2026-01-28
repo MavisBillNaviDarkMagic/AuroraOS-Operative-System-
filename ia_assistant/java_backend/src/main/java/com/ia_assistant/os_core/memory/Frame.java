@@ -47,4 +47,13 @@ public class Frame {
     public Integer getPageNumber() {
         return pageNumber;
     }
+
+    @Override
+    public String toString() {
+        if (isFree) {
+            return "[ Free ]";
+        } else {
+            return String.format("[P%d, Page %d]", processId, pageNumber);
+        }
+    }
 }

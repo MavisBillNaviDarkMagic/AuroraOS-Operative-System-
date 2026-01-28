@@ -2,7 +2,6 @@ package com.ia_assistant.os_core;
 
 import com.ia_assistant.os_core.concurrency.Thread;
 import com.ia_assistant.os_core.memory.PageTable;
-import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
@@ -43,8 +42,8 @@ public class Process {
         this.threads = new CopyOnWriteArrayList<>();
         
         // Al crear un proceso, automáticamente se crea su hilo principal.
-        System.out.println("Proceso Creado: " + this.toString());
         this.createThread(); // Crea el primer hilo
+        System.out.println("Proceso Creado: " + this.toString());
     }
 
     /**

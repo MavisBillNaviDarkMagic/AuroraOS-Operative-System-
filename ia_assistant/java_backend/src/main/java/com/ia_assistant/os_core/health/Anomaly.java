@@ -23,6 +23,18 @@ public class Anomaly {
         this.recommendation = recommendation;
     }
 
+    public Severity getSeverity() {
+        return severity;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public String getRecommendation() {
+        return recommendation;
+    }
+
     @Override
     public String toString() {
         return String.format("[%s] %s -> Sugerencia: %s", severity, description, recommendation);

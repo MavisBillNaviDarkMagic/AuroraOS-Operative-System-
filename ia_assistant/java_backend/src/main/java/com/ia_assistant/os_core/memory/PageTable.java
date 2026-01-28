@@ -1,6 +1,7 @@
 package com.ia_assistant.os_core.memory;
 
-import com.ia_assistant.os_core.Process;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Optional;
 
 /**

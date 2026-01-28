@@ -74,7 +74,8 @@ public class Scheduler {
                 strategy.returnThreadToQueue(currentThread);
                 currentThread = null; // Liberar la CPU para que el planificador elija de nuevo.
             }
-        }\n        // Si no es apropiativo, el hilo continuará hasta que se bloquee o termine.
+        }
+        // Si no es apropiativo, el hilo continuará hasta que se bloquee o termine.
     }
 
     public void blockThread(Thread thread) {

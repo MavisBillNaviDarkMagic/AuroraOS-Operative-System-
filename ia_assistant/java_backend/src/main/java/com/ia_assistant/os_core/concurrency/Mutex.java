@@ -89,4 +89,11 @@ public class Mutex {
         }
         return threadToUnblock;
     }
+
+    @Override
+    public String toString() {
+        String ownerStr = (owner != null) ? "Thread " + owner.getThreadId() : "None";
+        return String.format("Mutex[ID=%d, Locked=%b, Owner=%s, Waiting=%d]", 
+            mutexId, isLocked, ownerStr, waitingQueue.size());
+    }
 }
